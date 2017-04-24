@@ -14,4 +14,8 @@ This is a brief introduction about the GUI-Java-Slot-Machine software
 <p>Screenshots of the software are as follows;<br></p>
 
 ![](https://cloud.githubusercontent.com/assets/24616975/25319865/7a4d9892-28bf-11e7-91ac-5245afe44116.JPG)
+![](https://cloud.githubusercontent.com/assets/24616975/25319866/7a524856-28bf-11e7-91f0-ce0831f02f5e.JPG)
+![](https://cloud.githubusercontent.com/assets/24616975/25319867/7a58f2f0-28bf-11e7-959b-2dbf7d43e1d9.JPG)
 
+<p>Below is a screenshot of the text file with score saves;<br></p>
+![](https://cloud.githubusercontent.com/assets/24616975/25319864/7a47b92c-28bf-11e7-8501-41b9fafedb27.JPG)
